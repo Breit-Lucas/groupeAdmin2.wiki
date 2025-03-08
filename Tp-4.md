@@ -34,8 +34,11 @@ La configuration DNS repose sur named.conf et des fichiers de zones, et est dép
 Observations et analyse du comportement initial de Bind avant toute configuration.
 
 ### 1.2.2. Configuration du mode autoritaire
-Explication des différentes options activées dans Bind.
-Justification de la désactivation de la récursion pour des raisons de sécurité, afin d’éviter une utilisation détournée du serveur comme résolveur public.
-Discussion sur la nécessité ou non d’une zone inverse pour le sous-domaine.
+
+- Explication des différentes options activées dans Bind.
+
+- Justification de la désactivation de la récursion pour des raisons de sécurité, afin d’éviter une utilisation détournée du serveur comme résolveur public.
+
+- Discussion sur la nécessité ou non d’une zone inverse pour le sous-domaine.
 
 Extrait du fichier de configuration : named.conf
