@@ -41,6 +41,24 @@ Observations et analyse du comportement initial de Bind avant toute configuratio
 
 - Discussion sur la nécessité ou non d’une zone inverse pour le sous-domaine.
 
+Extrait du fichier de zone : l1-1.zone
+
+```conf
+
+$TTL 86400
+@       IN      SOA     ns.l1-1.ephec-ti.be. hostmaster.l1-1.ephec-ti.be. (
+                                        2025022801 ; Numéro de série
+                                        21600      ; Rafraîchissement
+                                        3600       ; Tentative de nouvelle vérification
+                                        604800     ; Expiration
+                                        86400 )    ; Durée minimale du cache
+
+        IN      NS      ns.l1-1.ephec-ti.be.
+        IN      A       54.36.181.144
+ns      IN      A       54.36.181.144
+www     IN      CNAME   ns
+```
+
 Extrait du fichier de configuration : named.conf
 
 ```conf
@@ -62,35 +80,20 @@ zone "l1-1.ephec-ti.be." {
   dnssec-policy default;
 };
 ```
-Extrait du fichier de zone : l1-1.zone
-
-```conf
-
-$TTL 86400
-@       IN      SOA     ns.l1-1.ephec-ti.be. hostmaster.l1-1.ephec-ti.be. (
-                                        2025022801 ; Numéro de série
-                                        21600      ; Rafraîchissement
-                                        3600       ; Tentative de nouvelle vérification
-                                        604800     ; Expiration
-                                        86400 )    ; Durée minimale du cache
-
-        IN      NS      ns.l1-1.ephec-ti.be.
-        IN      A       54.36.181.144
-ns      IN      A       54.36.181.144
-www     IN      CNAME   ns
-```
 
 ## 1.2.3. Création d’une image Docker pour Bind
-- Explication de la création du Dockerfile pour le serveur DNS.
+
 - Validation de l’image et tests pour s’assurer du bon fonctionnement.
+- Explication de la création du Dockerfile pour le serveur DNS.
+
 
 ## 1.3. Délégation de la zone
 
-- Indication des Resource Records nécessaires pour la délégation.
 - Captures d’écran démontrant le bon fonctionnement de la délégation.
+- Indication des Resource Records nécessaires pour la délégation.
 
 ## 1.4. Validation du serveur DNS autoritaire
 
-- Vérification avec Zonemaster.
 - Explication détaillée des tests effectués.
 - Identification des points d’amélioration et corrections avec preuves avant/après.
+- Vérification avec Zonemaster.
