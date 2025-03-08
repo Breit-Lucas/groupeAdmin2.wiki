@@ -61,3 +61,20 @@ zone "l1-1.ephec-ti.be." {
   inline-signing yes;
   dnssec-policy default;
 };
+
+Extrait du fichier de zone : l1-1.zone
+
+```conf
+
+$TTL 86400
+@       IN      SOA     ns.l1-1.ephec-ti.be. hostmaster.l1-1.ephec-ti.be. (
+                                        2025022801 ; Numéro de série
+                                        21600      ; Rafraîchissement
+                                        3600       ; Tentative de nouvelle vérification
+                                        604800     ; Expiration
+                                        86400 )    ; Durée minimale du cache
+
+        IN      NS      ns.l1-1.ephec-ti.be.
+        IN      A       54.36.181.144
+ns      IN      A       54.36.181.144
+www     IN      CNAME   ns
