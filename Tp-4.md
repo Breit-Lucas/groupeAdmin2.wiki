@@ -80,7 +80,7 @@ ns      IN      A       54.36.181.144
 www     IN      CNAME   ns
 ```
 
-### 1.2.3. Création d’une image Docker pour Bind
+## 1.2.3. Création d’une image Docker pour Bind
 - Explication de la création du Dockerfile pour le serveur DNS.
 - Validation de l’image et tests pour s’assurer du bon fonctionnement.
 
