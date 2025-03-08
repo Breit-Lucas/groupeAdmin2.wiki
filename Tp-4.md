@@ -79,3 +79,18 @@ $TTL 86400
 ns      IN      A       54.36.181.144
 www     IN      CNAME   ns
 ```
+
+### 1.2.3. Création d’une image Docker pour Bind
+- Explication de la création du Dockerfile pour le serveur DNS.
+- Validation de l’image et tests pour s’assurer du bon fonctionnement.
+
+## 1.3. Délégation de la zone
+
+- Indication des Resource Records nécessaires pour la délégation.
+- Captures d’écran démontrant le bon fonctionnement de la délégation.
+
+## 1.4. Validation du serveur DNS autoritaire
+
+- Vérification avec Zonemaster.
+- Explication détaillée des tests effectués.
+- Identification des points d’amélioration et corrections avec preuves avant/après.
