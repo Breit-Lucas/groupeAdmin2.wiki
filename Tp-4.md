@@ -36,9 +36,9 @@ Observations et analyse du comportement initial de Bind avant toute configuratio
 
 ### 1.2.2. Configuration du mode autoritaire
 
-- Explication des différentes options activées dans Bind.
-
 - Justification de la désactivation de la récursion pour des raisons de sécurité, afin d’éviter une utilisation détournée du serveur comme résolveur public.
+
+- Explication des différentes options activées dans Bind.
 
 - Discussion sur la nécessité ou non d’une zone inverse pour le sous-domaine.
 
