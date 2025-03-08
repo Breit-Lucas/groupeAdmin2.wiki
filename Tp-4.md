@@ -61,7 +61,7 @@ zone "l1-1.ephec-ti.be." {
   inline-signing yes;
   dnssec-policy default;
 };
-
+```
 Extrait du fichier de zone : l1-1.zone
 
 ```conf
