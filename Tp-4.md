@@ -43,7 +43,7 @@ Observations et analyse du comportement initial de Bind avant toute configuratio
 
 Extrait du fichier de configuration : named.conf
 
-directory "/var/cache/bind";
+" directory "/var/cache/bind";
 
 // Masquer la version du serveur pour éviter l’exploitation de failles connues
 version "not currently available";
@@ -60,3 +60,4 @@ zone "l1-1.ephec-ti.be." {
   inline-signing yes;
   dnssec-policy default;
 };
+"
