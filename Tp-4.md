@@ -29,7 +29,7 @@ La configuration DNS repose sur named.conf et des fichiers de zones, et est dép
 
 ## 1.2. Mise en place du serveur DNS autoritaire
 
-### ## 1.2.1. Premier test du conteneur
+### 1.2.1. Premier test du conteneur
 
 Observations et analyse du comportement initial de Bind avant toute configuration.
 
