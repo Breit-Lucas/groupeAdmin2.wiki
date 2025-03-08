@@ -26,3 +26,16 @@ Le dépôt GitHub réplique fidèlement l’arborescence du serveur, ne contenan
 ### Méthode de gestion des configurations
 
 La configuration DNS repose sur named.conf et des fichiers de zones, et est déployée via Docker avec un fichier docker-compose.yml.
+
+## 1.2. Mise en place du serveur DNS autoritaire
+
+### ## 1.2.1. Premier test du conteneur
+
+Observations et analyse du comportement initial de Bind avant toute configuration.
+
+### 1.2.2. Configuration du mode autoritaire
+Explication des différentes options activées dans Bind.
+Justification de la désactivation de la récursion pour des raisons de sécurité, afin d’éviter une utilisation détournée du serveur comme résolveur public.
+Discussion sur la nécessité ou non d’une zone inverse pour le sous-domaine.
+
+Extrait du fichier de configuration : named.conf
