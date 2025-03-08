@@ -78,3 +78,4 @@ $TTL 86400
         IN      A       54.36.181.144
 ns      IN      A       54.36.181.144
 www     IN      CNAME   ns
+```
