@@ -42,3 +42,21 @@ Observations et analyse du comportement initial de Bind avant toute configuratio
 - Discussion sur la nécessité ou non d’une zone inverse pour le sous-domaine.
 
 Extrait du fichier de configuration : named.conf
+
+directory "/var/cache/bind";
+
+// Masquer la version du serveur pour éviter l’exploitation de failles connues
+version "not currently available";
+
+allow-query { any; };
+allow-query-cache { none; };
+recursion no;
+};
+
+zone "l1-1.ephec-ti.be." {
+  type master;
+  file "/etc/bind/zones/l1-1.zone";
+  allow-transfer { none; };
+  inline-signing yes;
+  dnssec-policy default;
+};
