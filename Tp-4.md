@@ -15,11 +15,14 @@ Exemple : pour le groupe 2TL2-1, le domaine assigné sera :
 
 ## 1.1. Préparation de l’environnement
 
-Organisation du VPS et structure des répertoires
+### Organisation du VPS et structure des répertoires
+
 Les fichiers du projet sont stockés dans /shared/TP4, qui inclut notamment un dossier config_file contenant les fichiers de configuration DNS.
 
-Gestion du repository GitHub et du Wiki
+### Gestion du repository GitHub et du Wiki
+
 Le dépôt GitHub réplique fidèlement l’arborescence du serveur, ne contenant que le dossier TP4 avec sa structure interne.
 
-Méthode de gestion des configurations
+### Méthode de gestion des configurations
+
 La configuration DNS repose sur named.conf et des fichiers de zones, et est déployée via Docker avec un fichier docker-compose.yml.
