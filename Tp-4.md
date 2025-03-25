@@ -55,8 +55,8 @@ $TTL 86400
                                         86400 )    ; Durée minimale du cache
 
         IN      NS      ns.l1-1.ephec-ti.be.
-        IN      A       54.36.181.144
-ns      IN      A       54.36.181.144
+        IN      A       54.36.182.41
+ns      IN      A       54.36.182.41
 www     IN      CNAME   ns
 ```
 
