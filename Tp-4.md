@@ -9,9 +9,9 @@ Date de réalisation : 08-03-2025
 Avant de mettre en place un serveur DNS public, il est indispensable d’avoir un nom de domaine. Pour ce TP, nous utilisons le domaine principal ephec-ti.be, et chaque groupe se voit attribuer un sous-domaine sous la forme suivante :
 - l[1|2]-[#groupe].ephec-ti.be
 
-Exemple : pour le groupe 2TL2-1, le domaine assigné sera :  
+Exemple : pour le groupe 2TL2-8, le domaine assigné sera :  
 
-- l2-1.ephec-ti.be.
+- l2-8.ephec-ti.be.
 
 ## 1.1. Préparation de l’environnement
 
@@ -42,19 +42,19 @@ Observations et analyse du comportement initial de Bind avant toute configuratio
 
 - Discussion sur la nécessité ou non d’une zone inverse pour le sous-domaine.
 
-Extrait du fichier de zone : l1-1.zone
+Extrait du fichier de zone : l2-8.zone
 
 ```conf
 
 $TTL 86400
-@       IN      SOA     ns.l1-1.ephec-ti.be. hostmaster.l1-1.ephec-ti.be. (
+@       IN      SOA     ns.l2-8.ephec-ti.be. hostmaster.l1-1.ephec-ti.be. (
                                         2025022801 ; Numéro de série
                                         21600      ; Rafraîchissement
                                         3600       ; Tentative de nouvelle vérification
                                         604800     ; Expiration
                                         86400 )    ; Durée minimale du cache
 
-        IN      NS      ns.l1-1.ephec-ti.be.
+        IN      NS      ns.l2-8.ephec-ti.be.
         IN      A       54.36.182.41
 ns      IN      A       54.36.182.41
 www     IN      CNAME   ns
@@ -71,15 +71,15 @@ version "not currently available";
 allow-query { any; };
 allow-query-cache { none; };
 recursion no;
-};
 
-zone "l1-1.ephec-ti.be." {
+zone "l2-8.zone" {
   type master;
-  file "/etc/bind/zones/l1-1.zone";
+  file "/etc/bind/l2-8.zone";  # Mettre à jour le chemin vers le fichier de zone dans le conteneur
   allow-transfer { none; };
   inline-signing yes;
   dnssec-policy default;
 };
+
 ```
 
 ## 1.2.3. Création d’une image Docker pour Bind
