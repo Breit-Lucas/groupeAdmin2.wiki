@@ -74,7 +74,7 @@ recursion no;
 
 zone "l2-8.zone" {
   type master;
-  file "/etc/bind/l2-8.zone";  # Mettre à jour le chemin vers le fichier de zone dans le conteneur
+  file "/etc/bind/l2-8.zone";  
   allow-transfer { none; };
   inline-signing yes;
   dnssec-policy default;
