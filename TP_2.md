@@ -1,6 +1,6 @@
 # TP2 : Suite de la découverte de Docker
 
-Noms des auteurs :  ....................................
+Noms des auteurs :  Stocq Martin, Mertens Corentin, Breitenstein Lucas
 Date de réalisation : ....................................
 
 ## 1. Les volumes Docker
