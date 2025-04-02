@@ -1,6 +1,7 @@
 # TP6 : Sécurisation du service web public
 
-Noms des auteurs :  ....................................
+Noms des auteurs : Mertens Corentin, Stocq Martin, Breitenstein Lucas
+
 Date de réalisation : ....................................
 
 # 2. Sécurisation serveur
