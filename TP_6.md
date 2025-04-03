@@ -8,6 +8,14 @@ Date de réalisation : 03/04/2025
 
 Documentez et faites le point ici sur l'état de sécurisation de votre serveur.  
 
+### Vps mis à jour avant travail
+
+![image](https://github.com/user-attachments/assets/220d4b42-28d2-4d25-bbce-b70a8ca8ce1c)
+
+
+
+
+
 # 3. Sécurisation des données
 
 ## 3.1. Isolation de la base de données
