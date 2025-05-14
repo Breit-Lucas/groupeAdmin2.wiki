@@ -331,126 +331,41 @@
   * Mise en place : Authentification forte et segmentation des privilèges.
   * Priorité : Moyenne.
 
-## 5. Procédures de Sauvegarde et de Récupération après Incident
+### 5. Anticiper les Risques Résiduels et Gérer les Incidents (Détection, Réaction et Récupération)  
 
-### 5.1 Objectif
+#### 5.1. Évaluation des Objectifs de Récupération (RPO, RTO)  
 
-Assurer la continuité des services en cas de panne matérielle, attaque informatique ou perte de données, en s’appuyant sur des sauvegardes régulières et des procédures de restauration efficaces.
+##### 5.1.1. **Recovery Point Objective (RPO)**  
+**Définition :**  
+Le RPO (Recovery Point Objective) représente le laps de temps maximal de perte de données qu’une organisation peut tolérer lors d’un incident. Cet indicateur permet de définir la fréquence des sauvegardes pour garantir un retour à l’état antérieur en cas de panne ou de cyberattaque.  
 
-### 5.2 Stratégie de Sauvegarde
+Dans le cadre de l’entreprise fictive **"WoodyToys"**, les données sont principalement statiques, notamment la base de données. Cela permet de ne pas définir de RPO strict, puisque les données ne changent pas fréquemment. Un simple backup déporté sur un site externe permet de restaurer l’intégralité en cas de corruption.  
+En revanche, les boîtes mail contenant des informations critiques nécessitent une attention particulière. Pour limiter l'impact d’une éventuelle perte, un RPO de **24 heures** est recommandé, avec des sauvegardes régulières.  
 
-* **Type de sauvegarde** :
+##### 5.1.2. **Recovery Time Objective (RTO)**  
+**Définition :**  
+Le RTO (Recovery Time Objective) détermine le temps maximal acceptable pour restaurer un service après un incident. Cette durée inclut la détection, l’analyse, la réaction ainsi que la mise en place des solutions de secours nécessaires.  
 
-  * Incrémentale quotidienne pour réduire l’espace utilisé et le temps de sauvegarde.
-  * Complète chaque semaine pour disposer d’un état stable et complet des données.
+Pour **WoodyToys**, les services ne sont pas soumis à une exigence de disponibilité critique, car ils sont principalement utilisés lors de démonstrations. Néanmoins, un RTO de **48 heures** est conseillé pour garantir un retour à un fonctionnement normal dans un délai raisonnable.  
 
-* **Données sauvegardées** :
+#### 5.2. **Détection**  
+La mise en place d’outils de surveillance réseau est essentielle pour identifier rapidement les tentatives d'intrusion et les comportements anormaux. Des solutions comme **Fail2ban**, **Suricata** ou des systèmes de détection d'intrusion (IDS) permettent de prévenir les attaques.  
 
-  * **Base de données MariaDB** : Export SQL et copie des volumes Docker.
-  * **Mailbox** : Sauvegarde des mails et configurations.
-  * **Services Web** : Backup des fichiers de configuration, certificats SSL, et fichiers statiques.
-  * **Configurations DNS** : Export des zones et des paramètres DNS.
+#### 5.3. **Réaction**  
+Une fois une attaque détectée, il est crucial d'agir rapidement pour en limiter l'impact. Cela inclut :  
+- L’isolation des services compromis.  
+- La mise en œuvre de plans de reprise d’activité.  
+- La mobilisation des ressources humaines et techniques pour résoudre l’incident.  
 
-* **Emplacement des sauvegardes** :
+L’objectif principal est de stopper l’attaque, protéger les données sensibles et limiter les dégâts.  
 
-  * Stockage externe chiffré (S3, Backblaze) avec redondance géographique.
-  * Rétention : 30 jours glissants.
+#### 5.4. **Récupération**  
+Parallèlement à l’action corrective, la phase de récupération permet de restaurer le fonctionnement normal des services :  
+- Restauration des sauvegardes sécurisées.  
+- Réactivation des services sur des infrastructures de secours si nécessaire.  
+- Vérification de l'intégrité des données avant la remise en production.  
+  
 
-* **Méthode de chiffrement** :
+### 6. Évaluer et Maintenir les Contre-Mesures  
 
-  * AES-256 pour garantir la sécurité des données en cas de vol physique.
-
-* **Test de restauration** :
-
-  * Un test de restauration est effectué chaque mois pour valider l’intégrité des sauvegardes.
-
-### 5.3 Procédure de Récupération
-
-* **Incident mineur (fichier corrompu, perte de données isolée)** :
-
-  1. Identification du fichier ou de la base corrompue.
-  2. Récupération depuis la sauvegarde incrémentale la plus récente.
-  3. Vérification de l’intégrité après restauration.
-
-* **Incident majeur (panne serveur, attaque ransomware)** :
-
-  1. Isolement du serveur compromis pour éviter la propagation.
-  2. Récupération complète depuis la sauvegarde hebdomadaire.
-  3. Réplication des sauvegardes incrémentales successives.
-  4. Redémarrage des services et vérification de l’intégrité.
-
-* **Catastrophe totale (perte physique des serveurs)** :
-
-  1. Déploiement sur un VPS de secours.
-  2. Récupération des données sauvegardées à distance.
-  3. Reconfiguration des DNS et des services.
-
-## 6. Plan de Réponse aux Incidents de Sécurité
-
-### 6.1 Objectif
-
-Assurer une réponse rapide et structurée face aux incidents de sécurité pour minimiser les impacts et restaurer le fonctionnement normal des services.
-
-### 6.2 Détection et Identification
-
-* **Surveillance en temps réel** :
-
-  * Outils : Wazuh, Fail2Ban, Prometheus.
-  * Métriques surveillées : tentatives de connexion SSH, activité réseau inhabituelle, modifications de fichiers système.
-
-* **Journalisation** :
-
-  * Centralisation des logs (syslog, Docker logs) sur un serveur dédié.
-  * Rétention : 30 jours glissants pour les logs d’accès et d’erreurs.
-
-* **Notifications** :
-
-  * Envoi d’alertes par email et Slack en cas d’anomalie détectée.
-
-### 6.3 Analyse et Containment
-
-* **Isolation immédiate** :
-
-  * VPS compromis isolé du réseau (iptables, désactivation de l’interface).
-
-* **Analyse préliminaire** :
-
-  * Vérification des journaux pour identifier l’origine de l’attaque.
-  * Évaluation de l’étendue de l’incident (fichiers modifiés, accès non autorisés).
-
-* **Évaluation de l’intégrité** :
-
-  * Scan complet avec ClamAV et audit Docker.
-
-### 6.4 Eradication et Restauration
-
-* **Suppression des logiciels malveillants** :
-
-  * Exécution d’outils d’analyse anti-malware.
-  * Vérification des conteneurs et des volumes Docker.
-
-* **Correction des vulnérabilités** :
-
-  * Application des mises à jour de sécurité.
-  * Renforcement des règles du pare-feu.
-
-* **Restauration des données** :
-
-  * Si nécessaire, récupération depuis les sauvegardes les plus récentes.
-
-### 6.5 Suivi post-incident
-
-* **Audit de sécurité complet** :
-
-  * Vérification de l’intégrité des services et des données.
-  * Validation des configurations (firewall, Docker, base de données).
-
-* **Rapport d’incident** :
-
-  * Description de l’incident, des impacts, des mesures prises et des recommandations futures.
-
-* **Plan d’amélioration** :
-
-  * Renforcement des politiques de sécurité.
-  * Mise à jour des procédures de réponse aux incidents.
-
+Pour garantir la sécurité de l'infrastructure sur le long terme, un processus d’évaluation et de mise à jour des contre-mesures doit être établi. 
