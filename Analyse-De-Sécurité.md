@@ -369,3 +369,5 @@ Parallèlement à l’action corrective, la phase de récupération permet de re
 ## 6. Évaluer et Maintenir les Contre-Mesures  
 
 Pour garantir la sécurité de l'infrastructure sur le long terme, un processus d’évaluation et de mise à jour des contre-mesures doit être établi. 
+
+! Ce rapport a été réalisé avec l'aide de ChatGPT pour la rédaction et l'organisation des différentes sections de sécurité informatique. !
