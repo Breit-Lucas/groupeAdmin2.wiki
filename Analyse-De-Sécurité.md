@@ -331,27 +331,27 @@
   * Mise en place : Authentification forte et segmentation des privilèges.
   * Priorité : Moyenne.
 
-### 5. Anticiper les Risques Résiduels et Gérer les Incidents (Détection, Réaction et Récupération)  
+## 5. Anticiper les Risques Résiduels et Gérer les Incidents (Détection, Réaction et Récupération)  
 
-#### 5.1. Évaluation des Objectifs de Récupération (RPO, RTO)  
+### 5.1. Évaluation des Objectifs de Récupération (RPO, RTO)  
 
-##### 5.1.1. **Recovery Point Objective (RPO)**  
+#### 5.1.1. **Recovery Point Objective (RPO)**  
 **Définition :**  
 Le RPO (Recovery Point Objective) représente le laps de temps maximal de perte de données qu’une organisation peut tolérer lors d’un incident. Cet indicateur permet de définir la fréquence des sauvegardes pour garantir un retour à l’état antérieur en cas de panne ou de cyberattaque.  
 
 Dans le cadre de l’entreprise fictive **"WoodyToys"**, les données sont principalement statiques, notamment la base de données. Cela permet de ne pas définir de RPO strict, puisque les données ne changent pas fréquemment. Un simple backup déporté sur un site externe permet de restaurer l’intégralité en cas de corruption.  
 En revanche, les boîtes mail contenant des informations critiques nécessitent une attention particulière. Pour limiter l'impact d’une éventuelle perte, un RPO de **24 heures** est recommandé, avec des sauvegardes régulières.  
 
-##### 5.1.2. **Recovery Time Objective (RTO)**  
+#### 5.1.2. **Recovery Time Objective (RTO)**  
 **Définition :**  
 Le RTO (Recovery Time Objective) détermine le temps maximal acceptable pour restaurer un service après un incident. Cette durée inclut la détection, l’analyse, la réaction ainsi que la mise en place des solutions de secours nécessaires.  
 
 Pour **WoodyToys**, les services ne sont pas soumis à une exigence de disponibilité critique, car ils sont principalement utilisés lors de démonstrations. Néanmoins, un RTO de **48 heures** est conseillé pour garantir un retour à un fonctionnement normal dans un délai raisonnable.  
 
-#### 5.2. **Détection**  
+### 5.2. **Détection**  
 La mise en place d’outils de surveillance réseau est essentielle pour identifier rapidement les tentatives d'intrusion et les comportements anormaux. Des solutions comme **Fail2ban**, **Suricata** ou des systèmes de détection d'intrusion (IDS) permettent de prévenir les attaques.  
 
-#### 5.3. **Réaction**  
+### 5.3. **Réaction**  
 Une fois une attaque détectée, il est crucial d'agir rapidement pour en limiter l'impact. Cela inclut :  
 - L’isolation des services compromis.  
 - La mise en œuvre de plans de reprise d’activité.  
@@ -359,13 +359,13 @@ Une fois une attaque détectée, il est crucial d'agir rapidement pour en limite
 
 L’objectif principal est de stopper l’attaque, protéger les données sensibles et limiter les dégâts.  
 
-#### 5.4. **Récupération**  
+### 5.4. **Récupération**  
 Parallèlement à l’action corrective, la phase de récupération permet de restaurer le fonctionnement normal des services :  
 - Restauration des sauvegardes sécurisées.  
 - Réactivation des services sur des infrastructures de secours si nécessaire.  
 - Vérification de l'intégrité des données avant la remise en production.  
   
 
-### 6. Évaluer et Maintenir les Contre-Mesures  
+## 6. Évaluer et Maintenir les Contre-Mesures  
 
 Pour garantir la sécurité de l'infrastructure sur le long terme, un processus d’évaluation et de mise à jour des contre-mesures doit être établi. 
