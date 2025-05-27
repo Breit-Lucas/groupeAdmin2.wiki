@@ -330,7 +330,7 @@ Pour une surveillance efficace, les outils suivants sont envisagés :
 - Surveillance réseau via IDS comme **Suricata** ou **Snort**.  
 - Tests réguliers d’intégrité des fichiers critiques.
 
-> *Remarque : ChatGPT a aidé à rédiger cette liste en proposant plusieurs exemples pertinents.*
+
 
 ### 5.4. Réaction
 Procédure à suivre une fois une attaque détectée, pour minimiser les impacts :  
@@ -361,4 +361,7 @@ Pour assurer une sécurité durable, il est indispensable d’établir un proces
 
 
 
+## Remarque
 
+Ce document a été rédigé avec l'aide de **ChatGPT**, qui a fourni des exemples et structuré les informations pour faciliter la rédaction.  
+Cette collaboration a permis d'améliorer la clarté et la cohérence des contre-mesures et des procédures présentées.
