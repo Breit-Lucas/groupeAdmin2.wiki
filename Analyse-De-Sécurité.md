@@ -1,6 +1,7 @@
 # 1. Identification des Biens à Protéger
 
-![Diagramme sans nom drawio](https://github.com/user-attachments/assets/8421b190-d1cb-4247-bd4a-1dfc68866aae)
+
+![Diagramme sans nom drawio (2)](https://github.com/user-attachments/assets/7d8b61f8-d222-4479-88d9-7dc87d28b926)
 
 
 ## 1.1 Biens Physiques
