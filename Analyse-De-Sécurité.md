@@ -1,5 +1,8 @@
 # 1. Identification des Biens à Protéger
 
+![Diagramme sans nom drawio](https://github.com/user-attachments/assets/8421b190-d1cb-4247-bd4a-1dfc68866aae)
+
+
 ## 1.1 Biens Physiques
 - VPS de Martin
 
