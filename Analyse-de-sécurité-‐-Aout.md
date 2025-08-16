@@ -4,3 +4,14 @@ Comme convenu lors de la session de juin, nous avons recommencer notre analyse d
 ## 1. Identification des biens
 
 ![Diagramme sans nom drawio (2)](https://github.com/user-attachments/assets/7d8b61f8-d222-4479-88d9-7dc87d28b926)
+
+
+## 2. Vulnérabilités et menaces
+
+## 3. Analyse des risques
+
+## 4. Contre-mesures
+
+## 5. Gestion des risques résiduels et procédures de détection/réaction/récupération
+
+## 6. Amélioration continue
