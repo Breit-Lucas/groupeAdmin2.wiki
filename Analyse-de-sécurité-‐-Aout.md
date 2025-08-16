@@ -105,7 +105,11 @@ _Non applicable ici_
 
 - **Menace** : Une personnes peux usurper une identité avec le spoofing d'adresse mail , rendant les message falsifiés difficiles à identifier.
 
- 
+### Disponibilité :
+
+- **Vulnérabilité** : Absence de solutions de redondance ou de sauvegarde pour le serveur de messagerie.
+
+- **Menace** : Un problème technique ou une attaque (DDoS) peut rendre le serveur de messagerie indisponible
  
 ## 2.5 Services Web 
 
@@ -120,6 +124,12 @@ _Non applicable ici_
 - **Vulnérabilité** : laisser des failles pour des attaques par injection (XSS, SQLi, etc.). 
 
 - **Menace** : l’attaquant  injecte du  SQL ou XSS, compromettant les données et l'intégrité de l'application. 
+
+### Disponibilité : 
+
+- **Vulnérabilité** : pas assez de protection contre les attaques DDoS ou autres attaques visant à rendre le site indisponible.
+
+- **Menace** : Les attaques DDoS ou autres attaques par surcharge peuvent rendre le site web ou l'application hors ligne.
 
 #  3. Analyse des risques
 
