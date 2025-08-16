@@ -42,6 +42,12 @@ _Non applicable ici_
 
 - **Menace** : Une personnes peux usurper une identité avec le spoofing d'adresse mail , rendant les message falsifiés difficiles à identifier.
 
+### Disponibilité
+
+- **Vulnérabilité** : Absence de mécanismes de prévention contre les attaques DDoS.
+
+- **Menace** : Un attaquant peut lancer une attaque DDoS, rendant les services du VPS indisponibles pour les utilisateurs.
+
 ## 2.2 Serveur DNS
 
 ### Confidentialité :
