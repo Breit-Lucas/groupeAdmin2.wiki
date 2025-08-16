@@ -60,6 +60,12 @@ _Non applicable ici_
 
 -  **Menace** : Attaques par brute force ou injection SQL qui permettent à un attaquant de récupérer des données. 
 
+### Intégrité :
+
+- **Vulnérabilité** : pas de validation des données (comme des contrôles d'intégrité sur les tables).
+
+- **Menace** :  un attaquant peut altérer des données en ayant pris le contrôle du compte root ou par un malware injecté.
+
  
 ## 2.4 Serveur de messagerie (Mail) 
  
@@ -69,6 +75,13 @@ _Non applicable ici_
 - **Vulnérabilité** :  Communications non chiffrées par exemple envoie de mail en clair via SMTP  
 
 - **Menace** :  un attaquant peut intercepter des messages sur le reseaux (attaque de type man-in-the-middle)  
+
+### Intégrité :
+
+- **Vulnérabilité** : pas de anti-spam ou de mécanismes de validation des en-têtes (ex : SPF, DKIM, DMARC).
+
+- **Menace** : Une personnes peux usurper une identité avec le spoofing d'adresse mail , rendant les message falsifiés difficiles à identifier.
+
  
  
 ## 2.5 Services Web 
