@@ -1,4 +1,4 @@
-Comme convenu lors de la session de juin, nous avons recommencer notre analyse de sécurité de 0.
+Comme convenu lors de la session de juin, nous avons recommencer notre analyse de sécurité de 0 (à l'exception du shema).
 
 
 ## 1. Identification des biens
