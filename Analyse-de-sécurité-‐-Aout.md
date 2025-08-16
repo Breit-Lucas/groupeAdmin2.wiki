@@ -16,7 +16,7 @@ Comme convenu lors de la session de juin, nous avons recommencer notre analyse d
   - DNS
   - MAIL
 
-* Bas de donnée MariaDB
+* Base de donnée MariaDB
 
 
 
