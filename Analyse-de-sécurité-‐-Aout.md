@@ -131,7 +131,7 @@ _Non applicable ici_
 
 - **Menace** : Les attaques DDoS ou autres attaques par surcharge peuvent rendre le site web ou l'application hors ligne.
 
-## 2.5 Boîte Mail 
+## 2.6 Boîte Mail 
 
 ### Confidentialité :
 
@@ -151,9 +151,35 @@ _Non applicable ici_
 
 - **Menace** : Usurpation d'identité (spoofing) : Un attaquant peut falsifier l'adresse de l'expéditeur 
 
-#  3. Analyse des risques
+#  3.1 Analyse des risques
+## 3.1.1 risques général
+### Attaque Ddos
+- **risque** : attaque par déni de service (Ddos) qui pourrait rendre les services indisponnibles 
+- **probabilité** : réduite pour les infrastructure de petites tailles
 
-## 3.1 tableau des risques 
+### Mauvaise maintenance
+- **risque** : exploitation de faille et de vulnérabilités
+- **probabilité** : moyenne, les services ne sont pas toujours basée sur les version les plus récentes 
+
+## 3.1.2 vps
+### problème matériel (intrusion, panne, dégâts physique )
+- **risque** : risque de perte de donnée ou d'indisponibilité sur l'ensemble de l'infrastructure a cause de dégats ou de panne
+- **probabilité** : assez faible, étant donnés la faible taille de l'infrastructure et surtout le fait qu'elle soit sur des server avec de nombreuse redondance et systèmes de protection
+
+## 3.1.3 base de donnée
+### intrusion dans la base de données
+- **risque** : risque d'intrusion si les mdp sont stocké dans la bdd ou si le compte root n'est pas désactivé
+- **Probabilité** : forte si le déployement se fait de manière non-sécurisée
+
+### mauvaise configuration du réseau
+-**risque** : si le raiseau est mal configurer,des volumes peuvent se retrouver au mauvais endroit et par conséquent mener a des vols de données
+-**probabilité** : élevée si le reseau virtuel au sein du vps n'est pas correctement monté et sécurisé
+
+##3.1.4 service web
+
+
+
+## 3.2 tableau des risques 
 
 Voici le tableau mis à jour avec les informations que vous avez fournies sur les menaces liées au DNS et au courrier électronique :
 
