@@ -11,14 +11,9 @@ _**VPS de Martin Stocq**_
 
 ## Ordre de valeur des parties du bien
 
-1. 
+1. Partie logique : sécurité du VPS (fuite de données, hacking, vol de mot de passe)
+2. Partie physique : lieu d'hébergement (inondation, panne, destruction) 
 
-
-
-1)  
-***
-
-1)  
 
 #  2. Vulnérabilités et menaces
 
