@@ -32,6 +32,11 @@ Comme convenu lors de la session de juin, nous avons recommencer notre analyse d
 - **Vulnérabilité** : pas de DNSSEC (Domain Name System Security Extensions)
 - **Menace** : Attaques de cache poisoning qui va permettre de rediriger le trafic des utilisateurs vers des sites malveillants.
 
+### Intégrité :
+
+- **Vulnérabilité** : le serveur dns est mal configuré ( exemple : transferts de zone ouverts ) .
+- **Menace** : Falsification de réponses DNS permettant des attaques d'altération des résultats DNS.
+
 
 #  3. Analyse des risques
 
