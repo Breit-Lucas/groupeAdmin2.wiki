@@ -7,9 +7,15 @@ Comme convenu lors de la session de juin, nous avons recommencer notre analyse d
 
 ##  Ordre de valeur des biens
 
-### Bien principal 
+### 
+***
+Bien principal 
+***
 
-* VPS de Martin Stocq
+
+_**VPS de Martin Stocq**_
+
+***
 
 1)  
 
@@ -22,3 +28,4 @@ Comme convenu lors de la session de juin, nous avons recommencer notre analyse d
 #  5. Gestion des risques résiduels et procédures de détection/réaction/récupération
 
 #  6. Amélioration continue
+
