@@ -22,7 +22,7 @@ _**VPS de Martin Stocq**_
 
 ### Confidentialité :
 
-- **Vulnérabilité** (exemple, SSH avec mot de passe faible).
+- **Vulnérabilité** : (exemple, SSH avec mot de passe faible).
 - **Menace** :  Accès illégal par une personnes par un port ouvert (par exemple ssh )
  
 
@@ -30,6 +30,14 @@ _**VPS de Martin Stocq**_
 
 - **Vulnérabilité** : pas de protection anti-spam ou de mécanismes de validation des en-têtes
 - **Menace** : Une personnes peux usurper une identité avec le spoofing d'adresse mail , rendant les message falsifiés difficiles à identifier.
+
+## 2.2. Serveur DNS
+
+### Confidentialité :
+
+- **Vulnérabilité** : pas de DNSSEC (Domain Name System Security Extensions)
+- **Menace** : Attaques de cache poisoning qui va permettre de rediriger le trafic des utilisateurs vers des sites malveillants.
+
 
 #  3. Analyse des risques
 
