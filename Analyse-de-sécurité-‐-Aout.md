@@ -18,6 +18,8 @@ Comme convenu lors de la session de juin, nous avons recommencer notre analyse d
 
 * _Base de donnée_ : MariaDB
 
+* Boite de messagerie 
+
 ## Bien(s) immatériel(s)
 
 _Non applicable ici_
