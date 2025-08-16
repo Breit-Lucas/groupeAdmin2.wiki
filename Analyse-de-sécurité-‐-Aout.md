@@ -7,21 +7,20 @@ Comme convenu lors de la session de juin, nous avons recommencer notre analyse d
 
 ## Bien(s) physique(s)
 
-* VPS (Virtual Private Server)
+* _VPS_ (Virtual Private Server)
 
 ## Bien(s) logiques(s)
 
-* Services : 
+* _Services _: 
   - WEB
   - DNS
   - MAIL
 
-* Base de donnée MariaDB
-
-
-
+* _Base de donnée_ : MariaDB
 
 ## Bien(s) immatériel(s)
+
+_Non applicable ici_
 
 
 #  2. Vulnérabilités et menaces
