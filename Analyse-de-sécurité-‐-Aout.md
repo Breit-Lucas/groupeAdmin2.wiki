@@ -172,10 +172,40 @@ _Non applicable ici_
 - **Probabilité** : forte si le déployement se fait de manière non-sécurisée
 
 ### mauvaise configuration du réseau
--**risque** : si le raiseau est mal configurer,des volumes peuvent se retrouver au mauvais endroit et par conséquent mener a des vols de données
--**probabilité** : élevée si le reseau virtuel au sein du vps n'est pas correctement monté et sécurisé
+- **risque** : si le raiseau est mal configurer,des volumes peuvent se retrouver au mauvais endroit et par conséquent mener a des vols de données
+- **probabilité** : élevée si le reseau virtuel au sein du vps n'est pas correctement monté et sécurisé
 
 ##3.1.4 service web
+### aucun ou peu de chiffrement des données 
+- **risque** : avec un mauvais chiffrement des données ou des requetes, une personne mal intentionnée pourrait intercepter les requêtes
+- **probabilité** :  modérée si on utilise les bon systèmes de chiffrement
+
+###mauvaise configuration
+- **risque** : si un service web est mal configurer, des ports ouvert ou des compte administrateur non utilisés peuvent être a l'origine d'intrusion
+- **probabilité**:forte, la configuration d'une infrastructure est souvent la protection la plus importante
+
+##3.1.5 Dns
+### empoisonnement du cache
+- **risque** : de fausse entrée dns sont injectée dans le cache Dns(cache poisoning)
+- **probabilité** : de faible a moyenne si le cache est bien sécurisé
+
+### Dns non sécuriser 
+- **risque** : si DNSSEC n'est pas activé, une personne malveillante peut modifier les information des reponse car elle ne seront pas authentifiées 
+- **probabilité** : relativement faible si on active le DNSSEC, mais peut facilement etre oublié
+
+### espionnage des requetes
+- **risque** : si les requetes dns ne sont pas chiffrer, il est possible d'espionner le traffic dns
+- **probabilité**:faible,dans ce cas ci le trafic dns n'est pas important
+
+##3.1.6 service mail
+###boite mail non sécurisée
+- **risque**: si des mdp sont trop faible ou s'il peuvent être volé (erreur humaine) les risques d'intrusions sont élevés
+- **probabilité** : dans ce cas si assez faible car peut d'interet de se faire volé les mdp
+
+###interception des mails
+- **risque** : si les communications ne sont pas chiffrées, il y a un risque d'interception des mails et de potentiels vols de données
+- ** probabilité**:élevée surtout pour des petites infrastructures généralement mal implémentée(mais relativement faible dans ce cas ci car peu d'intérêt )
+
 
 
 
