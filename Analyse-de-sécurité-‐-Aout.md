@@ -200,13 +200,15 @@ _Non applicable ici_
 ##3.1.6 service mail
 ###boite mail non sécurisée
 - **risque**: si des mdp sont trop faible ou s'il peuvent être volé (erreur humaine) les risques d'intrusions sont élevés
-- **probabilité** : dans ce cas si assez faible car peut d'interet de se faire volé les mdp
+- **probabilité** : élevée , les attaque au phishing ou au faux mail sont très courantes et parfois très bien fait
 
 ###interception des mails
 - **risque** : si les communications ne sont pas chiffrées, il y a un risque d'interception des mails et de potentiels vols de données
-- ** probabilité**:élevée surtout pour des petites infrastructures généralement mal implémentée(mais relativement faible dans ce cas ci car peu d'intérêt )
+- ** probabilité**:élevée surtout pour des petites infrastructures mal implémentée
 
-
+###aucun filtre anti-spam
+- **risque** : si aucun film anti-spam n'est implémenté (SpamAssassin par exemple) il est possible de ralentir le traffic des mail avec du spam
+- **probabilité** : relativement faible pour des petites structure car aucun intérêt
 
 
 ## 3.2 tableau des risques 
