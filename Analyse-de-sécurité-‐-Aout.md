@@ -21,6 +21,19 @@ _**VPS de Martin Stocq**_
 
 #  2. Vulnérabilités et menaces
 
+## 2.1 . VPS 
+
+### Confidentialité :
+
+- **Vulnérabilité** (exemple, SSH avec mot de passe faible).
+- **Menace** :  Accès illégal par une personnes par un port ouvert (par exemple ssh )
+ 
+
+### Intégrité :
+
+- **Vulnérabilité** : pas de protection anti-spam ou de mécanismes de validation des en-têtes
+- **Menace** : Une personnes peux usurper une identité avec le spoofing d'adresse mail , rendant les message falsifiés difficiles à identifier.
+
 #  3. Analyse des risques
 
 #  4. Contre-mesures
