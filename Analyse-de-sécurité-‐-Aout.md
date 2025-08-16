@@ -83,7 +83,11 @@ _Non applicable ici_
 
 - **Menace** :  un attaquant peut altérer des données en ayant pris le contrôle du compte root ou par un malware injecté.
 
+### Disponibilité : 
 
+- **Vulnérabilité** : Absence de sauvegardes régulières ou de mécanismes de réplication des données.
+
+- **Menace** : La perte de données suite à une panne système ou une attaque peut entraîner une indisponibilité des services utilisant la base de données.
 
  
 ## 2.4 Serveur de messagerie (Mail) 
