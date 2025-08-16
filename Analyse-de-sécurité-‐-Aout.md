@@ -63,6 +63,12 @@ _Non applicable ici_
 
 - **Menace** : Falsification de réponses DNS permettant des attaques d'altération des résultats DNS.
 
+### Disponibilité
+
+- **Vulnérabilité** : Pas de mécanisme contre la redondance ou de serveurs DNS secondaires.
+
+- **Menace** : Si le serveur DNS principal devient indisponible, tout les autres domaine ou des services  peut devenir inaccessibles.
+
 ## 2.3 Base de données 
  
 ### Confidentialité : 
@@ -76,6 +82,8 @@ _Non applicable ici_
 - **Vulnérabilité** : pas de validation des données (comme des contrôles d'intégrité sur les tables).
 
 - **Menace** :  un attaquant peut altérer des données en ayant pris le contrôle du compte root ou par un malware injecté.
+
+
 
  
 ## 2.4 Serveur de messagerie (Mail) 
