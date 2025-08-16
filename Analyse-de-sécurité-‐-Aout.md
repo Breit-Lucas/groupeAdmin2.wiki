@@ -75,7 +75,7 @@ _Non applicable ici_
 
 ### Confidentialité : 
 
-- **Vulnérabilité **:  Utilisation d’une connexion HTTP au lieu de HTTPS ou stockage d'informations sensibles en clair. 
+- **Vulnérabilité**:  Utilisation d’une connexion HTTP au lieu de HTTPS ou stockage d'informations sensibles en clair. 
 
 - **Menace** : l’attaquant intercepte les données sensibles (identifiants, mots de passe, etc.)  lors de la navigation non chiffrée. 
 
