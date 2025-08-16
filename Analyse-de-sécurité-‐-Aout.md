@@ -105,6 +105,20 @@ _Non applicable ici_
 
 #  3. Analyse des risques
 
+## 3.1 tableau des risques 
+## 3.1 Tableau des risques 
+
+| #  | Menace                                         | Type                | Probabilité | Impact                               | Estimation du risque | Contre-mesure                                         |
+|----|------------------------------------------------|---------------------|-------------|--------------------------------------|----------------------|------------------------------------------------------|
+| 1  | Accès non autorisé                             | Sécurité / Intégrité| Modérée     | Fort                                 | Fort                 | Mise en place d’authentification SSH et désactivation du root |
+| 2  | Exploitation de vulnérabilité                  | Sécurité / Intégrité| Modérée     | Fort                                 | Fort                 | Maintenance régulière et application des correctifs  |
+| 3  | Attaque DDoS                                   | Disponibilité       | Modérée     | Moyen                                | Moyen                | Mise en place de protections anti-DDoS / anti-spam   |
+| 4  | Interception de données sensibles (mdp, clés)  | Confidentialité     | Modérée     | Fort                                 | Fort                 | Sécurisation et chiffrement des connexions (TLS/SSH) |
+| 5  | Attaque brute-force ou injections SQL (BDD)    | Confidentialité     | Modérée     | Fort (présence de mdp dans la DB)    | Fort                 | Sécurisation des requêtes, usage de requêtes préparées |
+| 6  | Endommagement des données (panne matérielle)   | Intégrité           | Faible      | Fort                                 | Moyen                | Création de redondance et mise en place de sauvegardes |
+
+
+
 #  4. Contre-mesures
 
 #  5. Gestion des risques résiduels et procédures de détection/réaction/récupération
