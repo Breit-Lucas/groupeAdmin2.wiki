@@ -7,8 +7,11 @@ Comme convenu lors de la session de juin, nous avons recommencer notre analyse d
 
 ##  Ordre de valeur des biens
 
+### Bien principal 
 
- 1)  
+* VPS de Martin Stocq
+
+1)  
 
 #  2. Vulnérabilités et menaces
 
