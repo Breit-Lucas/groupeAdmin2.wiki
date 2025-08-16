@@ -131,6 +131,20 @@ _Non applicable ici_
 
 - **Menace** : Les attaques DDoS ou autres attaques par surcharge peuvent rendre le site web ou l'application hors ligne.
 
+## 2.5 Boîte Mail 
+
+### Confidentialité :
+
+- **Vulnérabilité** : Absence de chiffrement de bout en bout pour les échanges de mails (par exemple, avec PGP ou S/MIME).
+
+- **Menace** : Interception des messages par des attaquants lors de leur transit, ce qui pourrait exposer des informations sensibles . 
+
+### Disponibilité :
+
+- **Vulnérabilité** : Pas de sauvegarde automatique ou de synchronisation des emails sur un autre serveur.
+
+- **Menace** : Un problème technique ou une panne peut rendre la boîte de messagerie inaccessible
+
 #  3. Analyse des risques
 
 ## 3.1 tableau des risques 
