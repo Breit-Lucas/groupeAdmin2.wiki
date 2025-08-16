@@ -13,7 +13,7 @@ _**VPS de Martin Stocq**_
 
 1. _Partie logique_ : sécurité du VPS (fuite de données, hacking, vol de mot de passe)
 2. _Partie physique_ : lieu d'hébergement (inondation, panne, destruction) 
-3. _Partie matérielle_ : Non applicable ici
+3. _Partie immatérielle_ : Non applicable ici
 
 
 #  2. Vulnérabilités et menaces
