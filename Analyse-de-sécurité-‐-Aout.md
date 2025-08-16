@@ -6,7 +6,21 @@ Comme convenu lors de la session de juin, nous avons recommencer notre analyse d
 ![Diagramme sans nom drawio (2)](https://github.com/user-attachments/assets/7d8b61f8-d222-4479-88d9-7dc87d28b926)
 
 ## Bien(s) physique(s)
+
+* VPS (Virtual Private Server)
+
 ## Bien(s) logiques(s)
+
+* Services : 
+  - WEB
+  - DNS
+  - MAIL
+
+* Bas de donnée MariaDB
+
+
+
+
 ## Bien(s) immatériel(s)
 
 
