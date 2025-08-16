@@ -11,7 +11,7 @@ Comme convenu lors de la session de juin, nous avons recommencer notre analyse d
 
 ## Bien(s) logiques(s)
 
-* _Services _: 
+* _Services_ : 
   - WEB
   - DNS
   - MAIL
