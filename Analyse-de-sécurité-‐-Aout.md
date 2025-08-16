@@ -5,16 +5,17 @@ Comme convenu lors de la session de juin, nous avons recommencer notre analyse d
 
 ![Diagramme sans nom drawio (2)](https://github.com/user-attachments/assets/7d8b61f8-d222-4479-88d9-7dc87d28b926)
 
-##  Ordre de valeur des biens
-
-### 
-***
-Bien principal 
-***
-
+## Bien principal 
 
 _**VPS de Martin Stocq**_
 
+## Ordre de valeur des parties du bien
+
+1. 
+
+
+
+1)  
 ***
 
 1)  
@@ -41,4 +42,9 @@ _**VPS de Martin Stocq**_
 #  5. Gestion des risques résiduels et procédures de détection/réaction/récupération
 
 #  6. Amélioration continue
+
+
+
+
+
 
