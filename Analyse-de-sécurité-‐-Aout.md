@@ -40,7 +40,7 @@ _Non applicable ici_
 - **Vulnérabilité** : pas de protection anti-spam ou de mécanismes de validation des en-têtes
 - **Menace** : Une personnes peux usurper une identité avec le spoofing d'adresse mail , rendant les message falsifiés difficiles à identifier.
 
-## 2.2. Serveur DNS
+## 2.2 Serveur DNS
 
 ### Confidentialité :
 
@@ -52,6 +52,38 @@ _Non applicable ici_
 - **Vulnérabilité** : le serveur dns est mal configuré ( exemple : transferts de zone ouverts ) .
 - **Menace** : Falsification de réponses DNS permettant des attaques d'altération des résultats DNS.
 
+## 2.3 Base de données 
+ 
+###Confidentialité : 
+ 
+- **Vulnérabilité** : Port MariaDB ouvert au public  
+
+-  **Menace** : Attaques par brute force ou injection SQL qui permettent à un attaquant de récupérer des données. 
+
+ 
+## 2.4 Serveur de messagerie (Mail) 
+ 
+
+###Confidentialité : 
+ 
+- **Vulnérabilité** :  Communications non chiffrées par exemple envoie de mail en clair via SMTP  
+
+- **Menace** :  un attaquant peut intercepter des messages sur le reseaux (attaque de type man-in-the-middle)  
+ 
+ 
+## 2.5 Services Web 
+
+###Confidentialité : 
+
+- **Vulnérabilité **:  Utilisation d’une connexion HTTP au lieu de HTTPS ou stockage d'informations sensibles en clair. 
+
+- **Menace** : l’attaquant intercepte les données sensibles (identifiants, mots de passe, etc.)  lors de la navigation non chiffrée. 
+
+### Intégrité :
+
+- **Vulnérabilité** : laisser des failles pour des attaques par injection (XSS, SQLi, etc.). 
+
+- **Menace** : l’attaquant  injecte du  SQL ou XSS, compromettant les données et l'intégrité de l'application. 
 
 #  3. Analyse des risques
 
