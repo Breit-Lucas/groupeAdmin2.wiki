@@ -145,6 +145,12 @@ _Non applicable ici_
 
 - **Menace** : Un problème technique ou une panne peut rendre la boîte de messagerie inaccessible
 
+### Vulnérabilité :
+
+- **Vulnérabilité** : pas de mécanismes de validation des en-têtes d'email 
+
+- **Menace** : Usurpation d'identité (spoofing) : Un attaquant peut falsifier l'adresse de l'expéditeur 
+
 #  3. Analyse des risques
 
 ## 3.1 tableau des risques 
