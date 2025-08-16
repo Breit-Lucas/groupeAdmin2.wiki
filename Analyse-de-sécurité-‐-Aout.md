@@ -5,15 +5,9 @@ Comme convenu lors de la session de juin, nous avons recommencer notre analyse d
 
 ![Diagramme sans nom drawio (2)](https://github.com/user-attachments/assets/7d8b61f8-d222-4479-88d9-7dc87d28b926)
 
-## Bien principal 
-
-_**VPS de Martin Stocq**_
-
-## Ordre de valeur des parties du bien
-
-1. _Partie logique_ : sécurité du VPS (fuite de données, hacking, vol de mot de passe)
-2. _Partie physique_ : lieu d'hébergement (inondation, panne, destruction) 
-3. _Partie immatérielle_ : Non applicable ici
+## * Bien(s) physique(s)
+## * Bien(s) logiques(s)
+## * Bien(s) immatériel(s)
 
 
 #  2. Vulnérabilités et menaces
