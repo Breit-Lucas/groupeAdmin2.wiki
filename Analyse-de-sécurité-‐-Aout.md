@@ -54,7 +54,7 @@ _Non applicable ici_
 
 ## 2.3 Base de données 
  
-###Confidentialité : 
+### Confidentialité : 
  
 - **Vulnérabilité** : Port MariaDB ouvert au public  
 
@@ -64,7 +64,7 @@ _Non applicable ici_
 ## 2.4 Serveur de messagerie (Mail) 
  
 
-###Confidentialité : 
+### Confidentialité : 
  
 - **Vulnérabilité** :  Communications non chiffrées par exemple envoie de mail en clair via SMTP  
 
@@ -73,7 +73,7 @@ _Non applicable ici_
  
 ## 2.5 Services Web 
 
-###Confidentialité : 
+### Confidentialité : 
 
 - **Vulnérabilité **:  Utilisation d’une connexion HTTP au lieu de HTTPS ou stockage d'informations sensibles en clair. 
 
