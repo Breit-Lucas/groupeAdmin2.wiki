@@ -238,6 +238,9 @@ Absolument. Voici le tableau mis à jour avec votre dernier ajout et trié par o
 
 ## Risques résiduels
 
+Dans les niveaux de risques, le risque résiduel est le plus faible. Il persiste malgré les différentes mesures de protections mises en places.
+C'est important de le prendre en compte.
+
 `Divisés en 3 parties :` 
 
 * Risque technique :
