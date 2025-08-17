@@ -193,7 +193,7 @@ _Non applicable ici_
 - **risque** : si DNSSEC n'est pas activé, une personne malveillante peut modifier les information des reponse car elle ne seront pas authentifiées 
 - **probabilité** : relativement faible si on active le DNSSEC, mais peut facilement etre oublié
 
-### espionnage des requetes
+### Espionnage des requetes
 - **risque** : si les requetes dns ne sont pas chiffrer, il est possible d'espionner le traffic dns
 - **probabilité**:faible,dans ce cas ci le trafic dns n'est pas important
 
