@@ -259,7 +259,9 @@ C'est important de le prendre en compte.
   - Indisponibilité du service suite à une erreur du fournisseur
 
 
-#  6. Amélioration continue
+# 6. Amélioration continue
+
+# 7. Sources
 
 
 
