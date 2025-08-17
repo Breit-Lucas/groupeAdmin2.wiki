@@ -261,7 +261,13 @@ C'est important de le prendre en compte.
 ## RPO et RTO 
 
 
-_**RPO**_ : 
+### _**RPO**_ (Recovery Point Objective)
+
+- Durée maximale durant laquelle un service ou un application peut rester indisponible
+
+  - Temps estimé : 1 jour 
+
+  - Grâces à des sauvegardes fréquentes, le moyen de rétablir rapidement
 
  
 
