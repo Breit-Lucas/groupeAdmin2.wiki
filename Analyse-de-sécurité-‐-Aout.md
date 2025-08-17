@@ -279,6 +279,14 @@ C'est important de le prendre en compte.
 
 # 6. Amélioration continue
 
+La sécurité de cette infrastructure, bien que moyenne devrait être suffisante pour le moment. Cependant il est important de maintenir et de faire évoluer cette sécurité afin de parer aux future éventualité. 
+Pour cela il est du devoir du responsable de la sécurité de :
+
+* Se tenir a jour de l’évolutions des potentielles menaces qui pourraient impacter l’infrastructure
+* Faire régulièrement des checks complets pour vérifier qu’il n’y ai aucune erreur
+* Faire évoluer l’infrastructure pour corriger les éventuels bugs et la rendre plus robuste
+
+
 # 7. Sources
 
   - https://www.forum-des-competences.org/
