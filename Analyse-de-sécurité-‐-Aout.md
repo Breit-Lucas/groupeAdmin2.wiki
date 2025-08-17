@@ -258,6 +258,14 @@ C'est important de le prendre en compte.
   - Intrusion au sein de l'entreprise du fournisseur
   - Indisponibilité du service suite à une erreur du fournisseur
 
+## RPO et RTO 
+
+Délais de restauration (RTO) et de tolérance de perte de donnée (RPO).
+
+_**RPO**_ : 
+
+ 
+
 
 # 6. Amélioration continue
 
@@ -265,7 +273,7 @@ C'est important de le prendre en compte.
 
   - https://www.forum-des-competences.org/
   - https://www.acronis.com/fr-fr/
-  - 
+  - https://www.hosteur.com/web
 
 
 
