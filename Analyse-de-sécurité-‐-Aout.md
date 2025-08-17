@@ -255,8 +255,8 @@ C'est important de le prendre en compte.
   - Fuite de données suite à une mauvaise gestion des accès
 
 * Risques liés au fournisseur
- - Intrusion au sein de l'entreprise du fournisseur
- - Indisponibilité du service suite à une erreur du fournisseur
+  - Intrusion au sein de l'entreprise du fournisseur
+  - Indisponibilité du service suite à une erreur du fournisseur
 
 
 #  6. Amélioration continue
