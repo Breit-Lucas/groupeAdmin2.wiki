@@ -267,9 +267,10 @@ C'est important de le prendre en compte.
 
   - Temps estimé : 1 jour 
 
-  - Grâces à des sauvegardes fréquentes, le moyen de rétablir rapidement
+  - Grâces à des sauvegardes fréquentes, le moyen de rétablir rapidement le service où l'application est assuré. Plus la fréquence de sauvegarde est        élevée plus le RPO pourra être diminué.
 
- 
+### _**RTO**_ (Recovery Time Objective)
+
 
 
 # 6. Amélioration continue
