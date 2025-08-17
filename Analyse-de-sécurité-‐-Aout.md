@@ -234,6 +234,21 @@ Absolument. Voici le tableau mis à jour avec votre dernier ajout et trié par o
 
 #  4. Contre-mesures
 
+| Menace | Contre-mesure |
+|--------|---------------|
+| Accès non autorisé | - Configurer l'authentification SSH<br>- Désactiver l'accès root |
+| Exploitation de vulnérabilité | - Assurer une maintenance régulière<br>- Appliquer les correctifs de sécurité |
+| Interception de données sensibles (mdp, clés) | - Sécuriser les connexions avec TLS/SSH<br>- Utiliser le chiffrement bout-en-bout |
+| Attaque brute-force ou injections SQL (BDD) | - Sécuriser les requêtes SQL<br>- Utiliser des requêtes préparées ou un ORM |
+| DDoS ou surconsommation de ressources via des requêtes DNS abusives | - Mettre en place des serveurs DNS secondaires<br>- Ajouter de la redondance |
+| Attaque DDoS | - Déployer des protections anti-DDoS<br>- Mettre en place des filtres anti-spam |
+| Endommagement des données (panne matérielle) | - Mettre en place des sauvegardes régulières<br>- Créer une infrastructure redondante |
+| DNS spoofing ou falsification de réponse | - Activer DNSSEC<br>- Sécuriser le cache DNS |
+| Usurpation d’identité, phishing, spam | - Sensibiliser les utilisateurs aux risques<br>- Former aux bonnes pratiques de sécurité |
+| Interception des messages (MITM) | - Chiffrer tous les échanges (TLS, SSH, etc.)<br>- Vérifier les certificats et empreintes |
+| Analyse du trafic DNS (espionnage) | - Utiliser DNS-over-HTTPS (DoH) ou DNS-over-TLS (DoT)<br>- Activer le chiffrement des requêtes DNS |
+
+
 #  5. Gestion des risques résiduels et procédures de détection/réaction/récupération
 
 ## Risques résiduels
