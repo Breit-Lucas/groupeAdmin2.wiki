@@ -260,17 +260,21 @@ C'est important de le prendre en compte.
 
 ## RPO et RTO 
 
-
 ### _**RPO**_ (Recovery Point Objective)
 
-- Durée maximale durant laquelle un service ou un application peut rester indisponible
+- Fenêtre de perte de données acceptable en cas d'incident.
 
-  - Temps estimé : 1 jour 
+  - Temps estimé : Un jour 
 
-  - Grâces à des sauvegardes fréquentes, le moyen de rétablir rapidement le service où l'application est assuré. Plus la fréquence de sauvegarde est        élevée plus le RPO pourra être diminué.
+  - Grâces à des sauvegardes fréquentes, on permet de diminuer le temps que l'on autorise pour de la perte de données. Plus la fréquence de sauvegarde est élevée, plus le RPO diminue.
 
 ### _**RTO**_ (Recovery Time Objective)
 
+- Durée maximale durant laquelle un service ou une application peut rester indisponible
+
+  - Une heure
+
+  - Dépend en fonction du service impacté. Remise en état rapide en fonction de la distance de la dernière sauvegarde.
 
 
 # 6. Amélioration continue
