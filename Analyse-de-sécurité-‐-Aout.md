@@ -260,7 +260,6 @@ C'est important de le prendre en compte.
 
 ## RPO et RTO 
 
-Délais de restauration (RTO) et de tolérance de perte de donnée (RPO).
 
 _**RPO**_ : 
 
