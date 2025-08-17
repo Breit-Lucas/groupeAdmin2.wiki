@@ -241,15 +241,15 @@ Absolument. Voici le tableau mis à jour avec votre dernier ajout et trié par o
 `Divisés en 3 parties :` 
 
 * Risque technique :
-- Attaques DDOS 
-- Erreur de sauvegarde
-- Faille zero-day
+  - Attaques DDOS 
+  - Erreur de sauvegarde
+  - Faille zero-day
 
 * Risques humains : 
-- Ingénierie sociale
-- Technique de Phishing
-- Mauvaise configuration
-- Fuite de données suite à une mauvaise gestion des accès
+  - Ingénierie sociale
+  - Technique de Phishing
+  - Mauvaise configuration
+  - Fuite de données suite à une mauvaise gestion des accès
 
 * Risques liés au 
 
