@@ -236,6 +236,12 @@ Absolument. Voici le tableau mis à jour avec votre dernier ajout et trié par o
 
 #  5. Gestion des risques résiduels et procédures de détection/réaction/récupération
 
+## Risque résiduel 
+
+`Divisés en 3 parties :` 
+
+
+
 #  6. Amélioration continue
 
 
