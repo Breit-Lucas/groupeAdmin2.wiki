@@ -175,16 +175,16 @@ _Non applicable ici_
 - **risque** : si le raiseau est mal configurer,des volumes peuvent se retrouver au mauvais endroit et par conséquent mener a des vols de données
 - **probabilité** : élevée si le reseau virtuel au sein du vps n'est pas correctement monté et sécurisé
 
-##3.1.4 service web
+## 3.1.4 service web
 ### aucun ou peu de chiffrement des données 
 - **risque** : avec un mauvais chiffrement des données ou des requetes, une personne mal intentionnée pourrait intercepter les requêtes
 - **probabilité** :  modérée si on utilise les bon systèmes de chiffrement
 
-###mauvaise configuration
+### mauvaise configuration
 - **risque** : si un service web est mal configurer, des ports ouvert ou des compte administrateur non utilisés peuvent être a l'origine d'intrusion
 - **probabilité**:forte, la configuration d'une infrastructure est souvent la protection la plus importante
 
-##3.1.5 Dns
+## 3.1.5 Dns
 ### empoisonnement du cache
 - **risque** : de fausse entrée dns sont injectée dans le cache Dns(cache poisoning)
 - **probabilité** : de faible a moyenne si le cache est bien sécurisé
@@ -197,16 +197,16 @@ _Non applicable ici_
 - **risque** : si les requetes dns ne sont pas chiffrer, il est possible d'espionner le traffic dns
 - **probabilité**:faible,dans ce cas ci le trafic dns n'est pas important
 
-##3.1.6 service mail
-###boite mail non sécurisée
+## 3.1.6 service mail
+### boite mail non sécurisée
 - **risque**: si des mdp sont trop faible ou s'il peuvent être volé (erreur humaine) les risques d'intrusions sont élevés
 - **probabilité** : élevée , les attaque au phishing ou au faux mail sont très courantes et parfois très bien fait
 
-###interception des mails
+### interception des mails
 - **risque** : si les communications ne sont pas chiffrées, il y a un risque d'interception des mails et de potentiels vols de données
 - ** probabilité**:élevée surtout pour des petites infrastructures mal implémentée
 
-###aucun filtre anti-spam
+### aucun filtre anti-spam
 - **risque** : si aucun film anti-spam n'est implémenté (SpamAssassin par exemple) il est possible de ralentir le traffic des mail avec du spam
 - **probabilité** : relativement faible pour des petites structure car aucun intérêt
 
