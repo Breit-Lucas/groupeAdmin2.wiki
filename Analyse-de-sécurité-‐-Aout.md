@@ -268,3 +268,6 @@ La sécurité de cette infrastructure, bien que de niveau moyen, devrait être s
 *   https://www.acronis.com/fr-fr/
 *   https://www.hosteur.com/web
 *   https://www.axido.fr/
+
+
+LA SYNTAXE ET L'ORTHOGRAPHE DE CE TRAVAIL ONT ETE CORRIGE PAR L'IA. 
