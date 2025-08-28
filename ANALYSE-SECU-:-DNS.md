@@ -1,6 +1,6 @@
 # Analyse de sécurité
 
-## 1. Identification des biens
+## Identification des biens
 
 ![SCHEMA RESEAU](https://github.com/user-attachments/assets/5f865b97-db9c-414f-94e0-106f4293babf)
 
@@ -19,9 +19,9 @@
 
 ---
 
-## 2. Vulnérabilités et menaces
+## Vulnérabilités et menaces
 
-### 2.2. Serveur DNS
+### Serveur DNS
 
 Sur un VPS, un service DNS peut subir différentes attaques.  
 Par exemple, le **tunneling DNS** peut être utilisé pour exfiltrer des données sensibles.  
@@ -32,9 +32,9 @@ Enfin, on peut citer le **DNS spoofing**, qui consiste à se faire passer pour u
 
 ---
 
-## 3. Analyse des risques
+## Analyse des risques
 
-### 3.5. DNS
+### DNS
 
 Chacune des menaces présentées ci-dessus peut avoir un impact important sur le service et, par conséquent, sur le site web hébergé.
 
@@ -49,7 +49,7 @@ Chacune des menaces présentées ci-dessus peut avoir un impact important sur le
 
 
 
-## 3.7. Tableau des risques
+## Tableau des risques
 
 | #  | Menace                     | Type                        | Probabilité | Impact                               | Estimation du risque | Contre-mesure                                                                 |
 |----|----------------------------|-----------------------------|-------------|--------------------------------------|----------------------|------------------------------------------------------------------------------|
@@ -58,7 +58,7 @@ Chacune des menaces présentées ci-dessus peut avoir un impact important sur le
 | 3  | Attaque par déni de service (DoS) | Saturation des services DNS | Élevée     | Variable (faible à critique selon cible) | Moyen à élevé       | - Protection anti-DDoS<br>- Configuration de fail2ban / iptables<br>- Redondance DNS |
 | 4  | DNS Spoofing               | Falsification de réponse DNS| Moyenne     | Élevé (usurpation de site)           | Élevé                | - Activation de DNSSEC<br>- Surveillance du trafic DNS<br>- Chiffrement DoT/DoH |
 
-# 4. Contre-mesures
+# Contre-mesures
 
 Afin de parer ces éventuelles attaques, nous avons mis en place plusieurs contre-mesures.
 La plus importante, évidemment, est de se tenir informé de l’évolution des différents services utilisés, comme Bind9, Fail2ban, SpamAssassin, et de les maintenir à jour afin de corriger les éventuelles failles pouvant être exploitées.
