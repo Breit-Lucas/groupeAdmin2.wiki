@@ -51,19 +51,12 @@ Chacune des menaces présentées ci-dessus peut avoir un impact important sur le
 
 ## 3.7. Tableau des risques
 
-| #  | Menace                                                               | Type                 | Probabilité | Impact                               | Estimation du risque | Contre-mesure                                                                    |
-|----|----------------------------------------------------------------------|----------------------|-------------|--------------------------------------|----------------------|----------------------------------------------------------------------------------|
-| 1  | Accès non autorisé                                                   | Sécurité / Intégrité | Modérée     | Fort                                 | Fort                 | Mise en place d’authentification SSH et désactivation du root                    |
-| 2  | Exploitation de vulnérabilité                                        | Sécurité / Intégrité | Modérée     | Fort                                 | Fort                 | Maintenance régulière et application des correctifs                              |
-| 3  | Interception de données sensibles (mdp, clés)                        | Confidentialité      | Modérée     | Fort                                 | Fort                 | Sécurisation et chiffrement des connexions (TLS/SSH)                             |
-| 4  | Attaque par force brute ou injections SQL (BDD)                      | Confidentialité      | Modérée     | Fort (présence de mdp dans la DB)    | Fort                 | Sécurisation des requêtes, usage de requêtes préparées                           |
-| 5  | DDoS ou surconsommation de ressources via des requêtes récursives abusives (DNS flood) | Disponibilité        | Modérée     | Fort                                 | Fort                 | Mise en place de redondance ou de serveurs DNS secondaires                       |
-| 6  | Attaque DDoS                                                         | Disponibilité        | Modérée     | Moyen                                | Moyen                | Mise en place de protections anti-DDoS / anti-spam                               |
-| 7  | Endommagement des données (panne matérielle)                         | Intégrité            | Faible      | Fort                                 | Moyen                | Création de redondance et mise en place de sauvegardes                           |
-| 8  | DNS spoofing ou falsification de réponse                             | Sécurité / Intégrité | Modérée     | Moyen                                | Moyen                | Mettre en place DNSSEC pour assurer l’intégrité des réponses DNS et sécurisation du cache DNS |
-| 9  | Usurpation d’identité, phishing, spam                                | Sécurité             | Modérée     | Moyen                                | Moyen                | Prévenir les potentielles cibles du danger                                     |
-| 10 | Interception des messages via une attaque de type man-in-the-middle  | Confidentialité      | Faible      | Fort                                 | Modéré               | Chiffrement des messages                                                         |
-| 11 | Analyse du trafic DNS (espionnage)                                   | Confidentialité      | Modérée     | Faible                               | Faible               | Chiffrement des requêtes                                                         |
+| #  | Menace                     | Type                        | Probabilité | Impact                               | Estimation du risque | Contre-mesure                                                                 |
+|----|----------------------------|-----------------------------|-------------|--------------------------------------|----------------------|------------------------------------------------------------------------------|
+| 1  | Tunneling DNS              | Contournement de firewall   | Faible      | Élevé (vol de données)               | Moyen                | - Filtrage DNS strict<br>- Inspection approfondie du trafic<br>- IDS/IPS    |
+| 2  | Cache Poisoning            | Altération de cache DNS     | Moyenne     | Modéré (redirection malveillante)    | Moyen                | - Utilisation de serveurs DNS sécurisés<br>- Randomisation des ports<br>- DNSSEC |
+| 3  | Attaque par déni de service (DoS) | Saturation des services DNS | Élevée     | Variable (faible à critique selon cible) | Moyen à élevé       | - Protection anti-DDoS<br>- Configuration de fail2ban / iptables<br>- Redondance DNS |
+| 4  | DNS Spoofing               | Falsification de réponse DNS| Moyenne     | Élevé (usurpation de site)           | Élevé                | - Activation de DNSSEC<br>- Surveillance du trafic DNS<br>- Chiffrement DoT/DoH |
 
 # 4. Contre-mesures
 
