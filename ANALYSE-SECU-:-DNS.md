@@ -73,50 +73,7 @@ Des filtres anti-spam, des protections anti-DDoS et un serveur DNS de secours on
 
 Enfin, une attaque moins courante dans ce cas, mais contre laquelle il faudrait pouvoir se défendre, est l'attaque par phishing ou par chantage pour voler des mots de passe. Pour cela, la solution la plus simple et efficace est d’informer sur les bonnes pratiques à adopter.
 
-# 5. Gestion des risques résiduels et procédures de détection/réaction/récupération
 
-## Risques résiduels
-
-Dans les niveaux de risques, le risque résiduel est le plus faible. Il persiste malgré les différentes mesures de protection mises en place. Il est important de le prendre en compte.
-
-Il est divisé en 3 parties :
-
-*   **Risques techniques :**
-    *   Attaques DDoS
-    *   Erreur de sauvegarde
-    *   Faille zero-day
-
-*   **Risques humains :**
-    *   Ingénierie sociale
-    *   Techniques de Phishing
-    *   Mauvaise configuration
-    *   Fuite de données suite à une mauvaise gestion des accès
-
-*   **Risques liés au fournisseur :**
-    *   Intrusion au sein de l'entreprise du fournisseur
-    *   Indisponibilité du service suite à une erreur du fournisseur
-
-## RPO et RTO
-
-### _**RPO**_ (Recovery Point Objective)
-
-*   Fenêtre de perte de données acceptable en cas d'incident.
-    *   **Temps estimé :** Un jour
-    *   Grâce à des sauvegardes fréquentes, on permet de diminuer la perte de données maximale autorisée. Plus la fréquence de sauvegarde est élevée, plus le RPO diminue.
-
-### _**RTO**_ (Recovery Time Objective)
-
-*   Durée maximale durant laquelle un service ou une application peut rester indisponible.
-    *   **Temps estimé :** Une heure
-    *   Dépend du service impacté. La remise en état est rapide en fonction de l'ancienneté de la dernière sauvegarde.
-
-# 6. Amélioration continue
-
-La sécurité de cette infrastructure, bien que de niveau moyen, devrait être suffisante pour le moment. Cependant, il est important de maintenir et de faire évoluer cette sécurité afin de parer aux futures éventualités. Pour cela, il est du devoir du responsable de la sécurité de :
-
-*   Se tenir à jour de l’évolution des menaces potentielles qui pourraient impacter l’infrastructure.
-*   Faire régulièrement des vérifications complètes pour s'assurer qu’il n’y ait aucune erreur.
-*   Faire évoluer l’infrastructure pour corriger les éventuels bugs et la rendre plus robuste.
 
 
 
