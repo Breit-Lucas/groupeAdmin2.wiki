@@ -39,17 +39,14 @@ Sur un vps un service Dns peut subir différentes attaques. Par exemple le tunne
 
 ## 3.5. DNS
 
-### Empoisonnement du cache (Cache poisoning)
-*   **Risque** : De fausses entrées DNS sont injectées dans le cache DNS.
-*   **Probabilité** : De faible à moyenne si le cache est bien sécurisé.
+Chacune des menaces présentée ci-dessus auraient des impacts fort sur le service et par conséquent sur le site web hébergé 
+Le tunneling Dns est une attaque qui consiste à contourner le firewall et donc voler des données en cas d’attaque l’impact serait important mais ce genre d’attaque reste relativement peu probable si de bonne sécurité et surtout une bonne protection et un bon filtrage sur le traffic
 
-### DNS non sécurisé
-*   **Risque** : Si DNSSEC n'est pas activé, une personne malveillante peut modifier les informations des réponses car elles ne seront pas authentifiées.
-*   **Probabilité** : Relativement faible si on active DNSSEC, mais peut facilement être oublié.
+Le cache poisonning est une attaque avec un impact relativement modérée. Le risque est d’être redirigé vers un site dangereux. La probabilité de ce genre d’attaque est moyenne et dépend majoritairement du serveur Dns utilisé et des protections mises en places
 
-### Espionnage des requêtes
-*   **Risque** : Si les requêtes DNS ne sont pas chiffrées, il est possible d'espionner le trafic DNS.
-*   **Probabilité** : Faible, dans ce cas-ci le trafic DNS n'est pas considéré comme critique.
+Les attaques par déni de services sont des attaques qui empêche l’accès au service et par conséquent le bon fonctionnement du site web en bloquant la resolution du nom. Sur des petites infrastructures comme celle-ci l’impact est relativement faible car peu de traffic mais sur des gros sites l’impact peut être catastrophique. La probabilité de ce genre d’attaques est très élevée mais si de bonnes protections comme spamAssasin ou fail2ban sont bien configurée la probabilité diminue
+
+Le Dns spoofing est une attaque avec un impact élevé car le risque est que quelqu’un puisse modifier les réponses des requêtes. La probabilité de ce genre d’attaque est moyenne, et une bonne configuration du dnssec peut empêcher ce genre d‘attaque
 
 
 
