@@ -1,52 +1,51 @@
-Voici mon analyse sécu uniquement du DNS
-
-
 # Analyse de sécurité
 
+## 1. Identification des biens
 
+![SCHEMA RESEAU](https://github.com/user-attachments/assets/5f865b97-db9c-414f-94e0-106f4293babf)
 
-# 1. Identification des biens
+### Bien(s) physique(s)
 
-<img alt="SCHEMA RESEAU" src="https://github.com/user-attachments/assets/5f865b97-db9c-414f-94e0-106f4293babf" />
+* _VPS_ (Virtual Private Server)
 
+### Bien(s) logique(s)
 
+* _Service_ : 
+  * DNS
 
-## Bien(s) physique(s)
+### Bien(s) immatériel(s)
 
-*   _VPS_ (Virtual Private Server)
+* _Non applicable dans ce cas_
 
-## Bien(s) logique(s)
+---
 
-*   _Service_ : 
-    
-    *   DNS
+## 2. Vulnérabilités et menaces
 
+### 2.2. Serveur DNS
 
-## Bien(s) immatériel(s)
+Sur un VPS, un service DNS peut subir différentes attaques.  
+Par exemple, le **tunneling DNS** peut être utilisé pour exfiltrer des données sensibles.  
+On retrouve également le **cache poisoning**, une technique consistant à injecter de fausses entrées dans la mémoire du résolveur DNS, ce qui permet de rediriger les utilisateurs vers des sites malveillants.  
 
-*   _Non applicable ici_
+Une autre menace courante est l’**attaque par déni de service (DDoS)**, qui empêche l’accès au service en saturant le serveur de requêtes.  
+Enfin, on peut citer le **DNS spoofing**, qui consiste à se faire passer pour un serveur DNS légitime afin de modifier les réponses aux requêtes.
 
-# 2. Vulnérabilités et menaces
+---
 
+## 3. Analyse des risques
 
-## 2.2. Serveur DNS
+### 3.5. DNS
 
+Chacune des menaces présentées ci-dessus peut avoir un impact important sur le service et, par conséquent, sur le site web hébergé.
 
-Sur un vps un service Dns peut subir différentes attaques. Par exemple le tunneling DNS peut être utilisé pour voler des données importantes. On peut aussi retrouver le cache poisonning parmi les menaces, une technique ou on injecte des fausse entrée dans la mémoire du résolveur DNS et donc rediriger les gens vers des sites dangereux. L’une des plus courante également est l’attaque par déni de service ou DdOS qui empeche l’accès au service (en bloquant la résolution de nom) en envoyant trop de requête et en saturant le service. Et pour finir on peut également citer Le Dns spoofing ou l’on se fait passer pour un serveur Dns pour modifier des réponse de requêtes.
+* **Tunneling DNS** : cette attaque permet de contourner le pare-feu et de voler des données. L’impact serait élevé en cas de succès, mais la probabilité reste relativement faible si le trafic est correctement filtré et les protections bien configurées.
 
+* **Cache poisoning** : l’impact est modéré, car le risque principal est la redirection des utilisateurs vers des sites frauduleux. La probabilité est moyenne et dépend surtout de la configuration du serveur DNS et des protections en place.
 
-# 3. Analyse des risques
+* **Déni de service (DDoS)** : ces attaques bloquent l’accès au service et perturbent le fonctionnement du site web en empêchant la résolution des noms de domaine. Sur une petite infrastructure comme celle-ci, l’impact reste limité faute de trafic important, mais sur des plateformes à forte audience, il peut être critique. La probabilité est élevée, mais elle peut être réduite grâce à des protections comme Fail2ban ou d’autres systèmes de mitigation adaptés.
 
-## 3.5. DNS
+* **DNS spoofing** : l’impact est élevé, car l’attaquant peut manipuler les réponses DNS et rediriger le trafic vers de fausses destinations. La probabilité est moyenne, mais l’activation et la bonne configuration de **DNSSEC** permettent de fortement limiter ce risque.
 
-Chacune des menaces présentée ci-dessus auraient des impacts fort sur le service et par conséquent sur le site web hébergé 
-Le tunneling Dns est une attaque qui consiste à contourner le firewall et donc voler des données en cas d’attaque l’impact serait important mais ce genre d’attaque reste relativement peu probable si de bonne sécurité et surtout une bonne protection et un bon filtrage sur le traffic
-
-Le cache poisonning est une attaque avec un impact relativement modérée. Le risque est d’être redirigé vers un site dangereux. La probabilité de ce genre d’attaque est moyenne et dépend majoritairement du serveur Dns utilisé et des protections mises en places
-
-Les attaques par déni de services sont des attaques qui empêche l’accès au service et par conséquent le bon fonctionnement du site web en bloquant la resolution du nom. Sur des petites infrastructures comme celle-ci l’impact est relativement faible car peu de traffic mais sur des gros sites l’impact peut être catastrophique. La probabilité de ce genre d’attaques est très élevée mais si de bonnes protections comme spamAssasin ou fail2ban sont bien configurée la probabilité diminue
-
-Le Dns spoofing est une attaque avec un impact élevé car le risque est que quelqu’un puisse modifier les réponses des requêtes. La probabilité de ce genre d’attaque est moyenne, et une bonne configuration du dnssec peut empêcher ce genre d‘attaque
 
 
 
