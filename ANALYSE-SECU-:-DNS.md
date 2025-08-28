@@ -60,12 +60,14 @@ Chacune des menaces présentées ci-dessus peut avoir un impact important sur le
 
 # 4. Contre-mesures
 
-Différentes mesures ont été mises en place pour prévenir les menaces potentielles. Les plus importantes sont probablement les protections principales comme l’authentification SSH ou la désactivation de l’accès root.
+Afin de parer ces éventuelles attaques, nous avons mis en place plusieurs contre-mesures.
+La plus importante, évidemment, est de se tenir informé de l’évolution des différents services utilisés, comme Bind9, Fail2ban, SpamAssassin, et de les maintenir à jour afin de corriger les éventuelles failles pouvant être exploitées.
 
-Des filtres anti-spam, des protections anti-DDoS et un serveur DNS de secours ont également été mis en place. Pour ce qui est du vol potentiel d’informations, les connexions ont été chiffrées de bout en bout. On pourrait également sécuriser les entrées dans les formulaires ou autres entrées utilisateur pour éviter les injections SQL.
+Il existe également des mesures simples mais efficaces pour protéger le DNS, comme l’activation de DNSSEC afin d’authentifier les enregistrements DNS.
+On peut aussi désactiver la récursion pour éviter qu’un attaquant externe ne puisse interroger le serveur.
 
-Enfin, une attaque moins courante dans ce cas, mais contre laquelle il faudrait pouvoir se défendre, est l'attaque par phishing ou par chantage pour voler des mots de passe. Pour cela, la solution la plus simple et efficace est d’informer sur les bonnes pratiques à adopter.
-
+L’utilisation de Docker Swarm pour gérer le trafic, ainsi que la randomisation des ports, sont également de bonnes pratiques pour renforcer la sécurité du DNS.
+Enfin, il est possible de chiffrer les données DNS grâce à DoT (DNS over TLS) ou DoH (DNS over HTTPS).
 
 
 
