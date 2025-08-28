@@ -67,7 +67,7 @@ Il existe également des mesures simples mais efficaces pour protéger le DNS, c
 On peut aussi désactiver la récursion pour éviter qu’un attaquant externe ne puisse interroger le serveur.
 
 L’utilisation de Docker Swarm pour gérer le trafic, ainsi que la randomisation des ports, sont également de bonnes pratiques pour renforcer la sécurité du DNS.
-Enfin, il est possible de chiffrer les données DNS grâce à DoT (DNS over TLS) ou DoH (DNS over HTTPS).
+Enfin, il est possible de chiffrer les données DNS grâce à DoT ou DoH.
 
 
 
