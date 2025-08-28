@@ -31,20 +31,8 @@ Voici mon analyse sécu uniquement du DNS
 
 ## 2.2. Serveur DNS
 
-### Confidentialité :
 
-*   **Vulnérabilité** : Pas de DNSSEC (Domain Name System Security Extensions).
-*   **Menace** : Attaques de type "cache poisoning" qui permettent de rediriger le trafic des utilisateurs vers des sites malveillants.
-
-### Intégrité :
-
-*   **Vulnérabilité** : Le serveur DNS est mal configuré (exemple : transferts de zone ouverts).
-*   **Menace** : Falsification de réponses DNS permettant des attaques d'altération des résultats DNS.
-
-### Disponibilité :
-
-*   **Vulnérabilité** : Pas de mécanisme de redondance ou de serveurs DNS secondaires.
-*   **Menace** : Si le serveur DNS principal devient indisponible, tous les autres domaines ou services peuvent devenir inaccessibles.
+Sur un vps un service Dns peut subir différentes attaques. Par exemple le tunneling DNS peut être utilisé pour voler des données importantes. On peut aussi retrouver le cache poisonning parmi les menaces, une technique ou on injecte des fausse entrée dans la mémoire du résolveur DNS et donc rediriger les gens vers des sites dangereux. L’une des plus courante également est l’attaque par déni de service ou DdOS qui empeche l’accès au service (en bloquant la résolution de nom) en envoyant trop de requête et en saturant le service. Et pour finir on peut également citer Le Dns spoofing ou l’on se fait passer pour un serveur Dns pour modifier des réponse de requêtes.
 
 
 # 3. Analyse des risques
