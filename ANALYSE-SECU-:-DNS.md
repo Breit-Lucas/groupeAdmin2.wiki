@@ -7,7 +7,7 @@ Voici mon analyse sécu uniquement du DNS
 
 # 1. Identification des biens
 
-![Schéma Réseau](<img width="1496" height="692" alt="SCHEMA RESEAU" src="https://github.com/user-attachments/assets/432fd1f1-0c72-46ef-85c1-4d0ce54aac3f" />)
+<img width="1496" height="692" alt="SCHEMA RESEAU" src="https://github.com/user-attachments/assets/d245a5fd-6319-4d74-8407-59e252dc5390" />
 
 ## Bien(s) physique(s)
 
