@@ -1,10 +1,9 @@
 Voici mon analyse sécu uniquement du DNS
 
 
-
 # Analyse de sécurité
 
-Comme convenu lors de la session de juin, nous avons recommencé notre analyse de sécurité de zéro (à l'exception du schéma).
+
 
 # 1. Identification des biens
 
@@ -133,12 +132,6 @@ La sécurité de cette infrastructure, bien que de niveau moyen, devrait être s
 *   Faire régulièrement des vérifications complètes pour s'assurer qu’il n’y ait aucune erreur.
 *   Faire évoluer l’infrastructure pour corriger les éventuels bugs et la rendre plus robuste.
 
-# 7. Sources
-
-*   https://www.forum-des-competences.org/
-*   https://www.acronis.com/fr-fr/
-*   https://www.hosteur.com/web
-*   https://www.axido.fr/
 
 
 LA SYNTAXE ET L'ORTHOGRAPHE DE CE TRAVAIL ONT ETE CORRIGE PAR L'IA. 
